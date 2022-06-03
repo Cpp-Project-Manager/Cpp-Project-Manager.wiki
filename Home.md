@@ -11,4 +11,4 @@ If you are running a Linux machine you most likely already have most of these to
 
 ## Table of content
 * [Installation](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Installation)
-* [Basic-Usage](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Basic-Usage)
+* [Usage](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Usage)
