@@ -35,7 +35,7 @@ SUBCOMMANDS:
 ```
 Commands may change or be updated in the future. The wiki will be frequently updated during Alpha and Beta testing. 
 
-General flag functionality:
+General flag functionality: \
 NOTICE: Flags may be changed to subcommands in upcomming releases but their functionality will still be the same. \
 `cppm --clean` cleans out cppm's /build directory \
 `cppm --config` configures cppm's defaults \
@@ -76,4 +76,19 @@ Examples: \
 `cppm new my_project` \
 `cppm new my_project code` \
 `cppm new my_project -c` \
-`cppm --no-git new my_project`
+`cppm --no-git new my_project` 
+
+
+
+```
+cppm.exe-init 
+
+USAGE:
+    cppm.exe init [OPTIONS]
+
+OPTIONS:
+    -c            Generate C files instead of C++ files
+    -h, --help    Print help information
+```
+
+`cppm init` is much like new, but it creates a project in the current working directory(the directory the terminal is in).
