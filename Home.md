@@ -1,2 +1,3 @@
 ## Welcome to the Cpp-Project-Manager!
 #### This wiki will be an extensive guide to using cppm!
+* [Basic-Usage](#Basic-Usage)
