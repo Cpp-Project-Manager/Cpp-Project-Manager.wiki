@@ -9,6 +9,6 @@ Some other recommended tools are: Git, VSCode, *clang-format, and *clang-tidy
 
 If you're on Linux, some of these tools may already be installed.
 
-## Table of content
+## Table of contents
 * [Installation](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Installation)
 * [Usage](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Usage)
