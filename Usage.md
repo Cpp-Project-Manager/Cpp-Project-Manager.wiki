@@ -1,20 +1,5 @@
 ## Basic usage of cppm
 
-### Getting Started
-
-So the first thing needed when cppm has just been installed is to run `cppm --config`, and it'll ask for your default editor.
-You should see something like this:
-```
-$ cppm --config
-Default editor: nvim
-Clang is installed.
-Clang++ is installed.
-Location: /some/path/.cppm/defaults.toml
-```
-If you don't, it is still fine.
-
-After that you are free to start using cppm.
-
 Running `cppm --help` produces this output
 
 ```
