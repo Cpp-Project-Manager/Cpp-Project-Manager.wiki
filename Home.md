@@ -1,13 +1,13 @@
-## Welcome to the Cpp-Project-Manager!
+<h2 style="text-align:center"> Welcome to the Cpp-Project-Manager! </h2>
 This wiki is an extensive guide to using cppm!
 
 ## Requirements
-Cppm has only been tested on Clang, Clang++, GCC and G++. So if you're working with C, one of these 2 C compilers will be needed, and if you're working with C++, one of these 2 C++ compilers are going to be needed. It's preferable that you have Clang instead GCC, but either one works. Compilation with MSVC is being looked into.
-
-Some other recommended tools are: Git, VSCode, *clang-format, and *clang-tidy
-*Requires Clang/LLVM tools
+- Cppm has only been tested on Clang, Clang++, GCC, and G++ so one of these compilers will be needed for c/c++.
+- clang-tidy, clangd, and clang-format will be needed if you wish to use cppm's integrated linting and formatting 
+- Recommended tools: Git, Visual Studio Code
 
 If you're on Linux, some of these tools may already be installed.
+### All requirements need to be on your [PATH]().
 
 ## Table of contents
 * [Installation](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Installation)
