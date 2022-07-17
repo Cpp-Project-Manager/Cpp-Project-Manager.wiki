@@ -1,9 +1,10 @@
-## Basic usage of cppm
+## Basic Usage
 
-Running `cppm --help` produces this output
+### Cppm Help
 
-```
-cppm 3.0.3
+```bash
+> cppm --help
+cppm 3.0.4
 Maou Shimazu <maoushimazu@protonmail.com>, BrandonDoesDev <brandon.powell.dev@gmail.com>, Ruby Star <perhaps-you-know@what-is.ml>
 A C++ Project Manager
 
@@ -34,23 +35,33 @@ SUBCOMMANDS:
     watch       Constantly watch a file for changes and build/run when changes are detected
 ```
 
-Commands may change or be updated in the future. The wiki will be frequently updated during Alpha and Beta testing.
+Commands are likely to change and be updated in the future; this wiki page will be updated frequently during Alpha and Beta testing.
 
-General flag functionality: \
-NOTICE: Flags may be changed to subcommands in upcomming releases but their functionality will still be the same. \
-`cppm --clean` cleans out cppm's /build directory \
-`cppm --config` configures cppm's defaults \
-`cppm --help` prints the help message \
-`cppm --list` lists all projects configured with cppm \
-`cppm --no-git` disables cppm's git integration \
-`cppm --remove` removes a cppm project. It takes 1 required argument \<REMOVE> which is the name of the project you want to remove. If the project does not exist, the program might panic or just not do anything. \
-`cppm --toml` outputs the location of the config file where all project locations are stored \
-`cppm --version` prints the current version of cppm
+#### Command-Line Flag Functionality
+***Note**: Flags may be changed to subcommands in upcomming releases, though their functionality will remain the same.*
+
+`cppm --clean`: cleans out Cppm's `/build` directory
+
+`cppm --config`: configures Cppm's defaults
+
+`cppm --help`: prints the above help message
+
+`cppm --list`: lists all projects configured with cppm
+
+`cppm --no-git`: prevents Cppm from running `git init` automatically after creating a new project
+
+`cppm --remove <PROJECT_NAME>`: removes a cppm project. It takes one argument (required), your project's name. If the project does not exist, Cppm will likely panic
+
+`cppm --toml`: outputs the location of the config file where all project locations are stored
+
+`cppm --version`: prints the current version of cppm
 
 Cppm can be used to only generate a project or used to completely build and run projects.
 
-```
-cppm.exe-new
+### Cppm New
+
+```bash
+> cppm new
 Creates a new cppm project
 
 USAGE:
@@ -65,22 +76,28 @@ OPTIONS:
     -h, --help    Print help information
 ```
 
-cppm new takes 1 required argument, \<NAME> which is the name of your project, 1 optional argument, \*\<EDITOR> which is the editor you want to use to open the project.
+The command `cppm new` has two arguments; one required, and one optional. The first argument, your project's name, is required. The second argument, your preferred editor, is optional. It should default to your usual editor.
 
-\*The editor option currently only takes raw commands for opening a project, such as code, or subl for vscode and sublime. In future releases there will be available aliases and a list of editors that cppm has been tested against.
+***NOTE**: The editor option currently only takes raw commands for opening a project, such as code, or subl for vscode and sublime. In future releases there will be available aliases and a list of editors that cppm has been tested against.*
 
-cppm new has 1 flag, -c which generates a C project and compiles it as such.
+The command `cppm new` has a single flag, `cppm -c`, which generates a C project rather than a C++ project.
 
-The `--no-git` flag generates a project without initalizing an empty git repository in it.
+***NOTE**: `-c` is an optional argument, and when not passed to Cppm, your projects default to C++.*
 
-Examples: \
-`cppm new my_project` \
-`cppm new my_project code` \
-`cppm new my_project -c` \
-`cppm --no-git new my_project`
+The `--no-git` flag for `cppm new` has the same functionality as listed in the [Command-Line Flag Functionality](#command-line-flag-functionality) section.
 
+Example `cppm new` usage:
+```bash
+> cppm new my_project
+> cppm new my_project code_editor
+> cppm new my_project -c
+> cppm --no-git new my_project
 ```
-cppm.exe-init
+
+### Cppm Init
+
+```bash
+> cppm init
 
 USAGE:
     cppm.exe init [OPTIONS]
@@ -90,4 +107,4 @@ OPTIONS:
     -h, --help    Print help information
 ```
 
-`cppm init` is much like new, but it creates a project in the current working directory(the directory the terminal is in).
+This command is much like `cppm new`, though instead of creating a new directory for your project, it initializes the current directory as a Cppm project.
