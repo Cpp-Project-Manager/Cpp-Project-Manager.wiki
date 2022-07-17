@@ -1,5 +1,5 @@
-<h2 style="text-align:center"> Welcome to the Cpp-Project-Manager! </h2>
-This wiki is an extensive guide to using cppm!
+<h2 align="center"> Welcome to the Cpp-Project-Manager! </h2>
+<p align="center">This wiki is an extensive guide to using cppm! </p>
 
 ## Requirements
 - Cppm has only been tested on Clang, Clang++, GCC, and G++ so one of these compilers will be needed for c/c++.
