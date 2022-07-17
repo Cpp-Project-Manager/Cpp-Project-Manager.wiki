@@ -12,7 +12,7 @@ If you're on Linux, some of these tools may already be installed. **All requirem
 <h2 align="center"> Installation </h2>
 
 There are three ways to get cppm:
-1. [Download](https://github.com/Cpp-Project-Manager/Cpp-Project-Manager/releases/latest) the latest build for Windows.
+1. [Download](https://github.com/Cpp-Project-Manager/Cpp-Project-Manager/releases/latest) the latest build for Windows and Ubuntu.
 2. Install with Cargo `cargo install cppm`
 3. Get with our [custom installer](https://github.com/maou-shimazu/cppm-installer). (Not recommended, is being rewritten at the moment.)
 
