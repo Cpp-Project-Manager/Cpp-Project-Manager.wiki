@@ -24,7 +24,7 @@ How to add directories to the path on [Linux](https://medium.com/codex/adding-ex
 
 <h2 align="center"> Quick Start </h2>
 <p> Cppm needs to be configured on fresh install, after that, unless you install new tools, you don't need to worry about this step again. </p>
-<p> Run <code> cppm --config </code> and cppm will configure itself. You can begin using cppm after this. There are some things that may not work with just this step and require you to do a few more things, refer to the next few pages to learn about that. </p>
+<p> Run <code> cppm --config </code> and cppm will configure itself. You can begin using cppm after this. There are some things that may not work with just this step and require you to do a few more things, refer to the usage page to learn about that. </p>
 
 ```
 $ cppm --config
