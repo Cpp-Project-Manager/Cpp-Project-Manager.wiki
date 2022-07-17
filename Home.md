@@ -33,8 +33,3 @@ Clang is installed.
 Clang++ is installed.
 Location: /some/path/.cppm/defaults.toml
 ```
-
-<h2 align="center"> Table of contents </h2>
-
-* [Installation](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Installation)
-* [Usage](https://github.com/Maou-Shimazu/Cpp-Project-Manager/wiki/Usage)
