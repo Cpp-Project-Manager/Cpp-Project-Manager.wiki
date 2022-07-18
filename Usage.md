@@ -5,7 +5,6 @@
 ```bash
 > cppm --help
 cppm 3.0.4
-Maou Shimazu <maoushimazu@protonmail.com>, BrandonDoesDev <brandon.powell.dev@gmail.com>, Ruby Star <perhaps-you-know@what-is.ml>
 A C++ Project Manager
 
 USAGE:
@@ -26,12 +25,14 @@ OPTIONS:
 SUBCOMMANDS:
     build       Build your project to build directory
     clean       Clean current build
+    clint       Lints and shows error checks for the project
+    format      Format files in project
     git-init    Initialize a new cppm project to an existing git repo
     help        Print this message or the help of the given subcommand(s)
     init        Initialize a cppm project in current directory
     new         Creates a new cppm project
     open        Open a cppm project
-    run         Run project's main file
+    run         Run your project
     watch       Constantly watch a file for changes and build/run when changes are detected
 ```
 
